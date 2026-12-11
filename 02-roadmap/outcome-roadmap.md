@@ -22,4 +22,4 @@
 |---|---|---|---|
 | Now (0 to 3 mo) | We bet cutting the daily log from 14 fields to 4 will raise log completion and give office teams a reason to act on field updates fast, for field workers and the office staff who depend on their logs | Daily Log/Workflow | % of field updates getting an office action within 24h (KR2) |
 | Next (3 to 6 mo) | We bet moving time tracking into the field app will turn logging into a daily habit for field workers, for office teams who need clean time data to close work | Field Mobile | DAU/WAU lift among activated users at week 8 (KR1) |
-| Later (6 to 12 mo) | Bet: in-app photo markup and annotation will pull field teams off their camera app and into Meridian, for office reviewers who need to approve or adjust work without chasing people down | Field Capture (unassigned) | Median days from work complete to approval (KR3) |
+| Later (6 to 12 mo) | We bet in-app photo markup and annotation will pull field teams off their camera app and into Meridian, for office reviewers who need to approve or adjust work without chasing people down | Field Capture (unassigned) | Median days from work complete to approval (KR3) |
